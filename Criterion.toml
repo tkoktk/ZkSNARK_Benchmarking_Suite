@@ -1,0 +1,7 @@
+plot_config = [
+    { name = "custom_style", value = true },
+    { name = "default_font", value = "sans" },
+    { name = "show_explanation", value = false }
+]
+
+report_format = { version = "v0.9.0", style = "minimal" }
